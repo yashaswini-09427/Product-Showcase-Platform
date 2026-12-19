@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ShowCase – Product Showcase Platform</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="nav">
+  <a class="logo" href="#/home"><i class="fa-solid fa-cube"></i> ShowCase</a>
+  <button id="burger" aria-label="Menu"><i class="fa-solid fa-bars"></i></button>
+  <nav id="menu">
+    <a href="#/home">Home</a><a href="#/catalog">Catalog</a><a href="#/categories">Categories</a>
+    <a href="#/brands">Brands</a><a href="#/compare">Compare <span class="badge" id="cmpN">0</span></a>
+    <a href="#/wishlist">Wishlist <span class="badge" id="wishN">0</span></a><a href="#/contact">Contact</a>
+    <span id="authLinks"></span>
+    <button id="theme" aria-label="Toggle dark mode"><i class="fa-solid fa-moon"></i></button>
+  </nav>
+</header>
+<main id="app"></main>
+<footer class="foot">
+  <p><b>ShowCase</b> – Product Showcase Platform · Data Alcott Systems · Task WD-SW-003 · Student DAS-SW-003</p>
+  <p><a href="#/catalog">Catalog</a> <a href="#/brands">Brands</a> <a href="#/contact">Contact</a></p>
+</footer>
+<div id="toast" role="status"></div>
+<script src="script.js"></script>
+</body>
+</html>
