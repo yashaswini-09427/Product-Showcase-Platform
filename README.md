@@ -45,8 +45,6 @@ Product-Showcase-Platform/
 ├── style.css
 ├── script.js
 ├── README.md
-└── assets/
-    └── images/
 ```
 
 ## 🚀 How to Run
